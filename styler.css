@@ -1,0 +1,38 @@
+.box1{
+    background-color: black;
+    height: 50px;
+    width: 50px;
+    
+}
+.box1:hover{
+    background-color: black;
+    height: 50px;
+    width: 50px;
+    transform: translate(200px, 400px);
+}
+.box2{
+    background-color: rgb(223, 60, 60);
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    
+}
+.box2:hover{
+    transform: translate(-100px, -150px);
+    background-color: rgb(223, 60, 60);
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+}
+.box3{
+    background-color: rgb(255, 35, 35);
+    height: 50px;
+    width: 80px;
+}
+.box3:hover{
+    background-color: rgb(255, 35, 35);
+    height: 50px;
+    width: 80px;
+    transform: translate(300px, 50px) rotate(90deg);
+}
+
